@@ -1,7 +1,10 @@
+from src.treino import executar_treino
+
+
 def main():
-    print('Projeto Python inicializado com sucesso!')
+    executar_treino()
 
 
-if __name__ == '__main__':
+if __name__ == "__main__":
     main()
 
